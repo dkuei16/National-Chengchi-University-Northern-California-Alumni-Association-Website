@@ -931,6 +931,16 @@ body.zh-mode .choir-story-language.zh {
   font-size: clamp(16px, 1.3vw, 19px);
   line-height: 1.75;
 }
+.choir-story-content + .choir-story-content {
+  margin-top: 48px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(13, 34, 64, 0.2);
+}
+.choir-story-language h3 {
+  margin: 32px 0 14px;
+  color: var(--navy);
+  font: 600 clamp(20px, 2.4vw, 28px)/1.2 var(--heading-font);
+}
 
 /* Team Page */
 .team-directory {
