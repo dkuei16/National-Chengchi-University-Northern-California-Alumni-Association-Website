@@ -894,6 +894,44 @@ body.zh-mode .event-detail-image.zh {
   margin-top: 16px;
 }
 
+.choir-story-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--navy);
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+.choir-story-link:hover,
+.choir-story-back:hover {
+  color: var(--gold);
+}
+.choir-story {
+  padding: 40px clamp(22px, 7.6vw, 120px) 100px;
+}
+.choir-story-back {
+  color: var(--navy);
+  font-size: 15px;
+  text-underline-offset: 4px;
+}
+.choir-story-content {
+  max-width: 780px;
+  margin: 36px auto 0;
+}
+html.zh-mode .choir-story-language.zh,
+body.zh-mode .choir-story-language.zh {
+  display: block;
+}
+.choir-story-language h2 {
+  margin: 0 0 24px;
+  color: var(--navy);
+  font: 600 clamp(28px, 3.5vw, 46px)/1.15 var(--heading-font);
+}
+.choir-story-language p {
+  margin: 0 0 22px;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.75;
+}
+
 /* Team Page */
 .team-directory {
   padding: 45px clamp(22px, 7.6vw, 120px) 112px;
