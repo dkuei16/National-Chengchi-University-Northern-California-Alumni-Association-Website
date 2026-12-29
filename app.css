@@ -894,9 +894,14 @@ body.zh-mode .event-detail-image.zh {
   margin-top: 16px;
 }
 
+.choir-story-links {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 24px;
+}
 .choir-story-link {
   display: inline-block;
-  margin-top: 24px;
   color: var(--navy);
   font-weight: 600;
   text-underline-offset: 4px;
@@ -907,6 +912,12 @@ body.zh-mode .event-detail-image.zh {
 }
 .choir-story {
   padding: 40px clamp(22px, 7.6vw, 120px) 100px;
+}
+.choir-story-photo {
+  display: block;
+  width: min(100%, 780px);
+  height: auto;
+  margin: 28px auto 0;
 }
 .choir-story-back {
   color: var(--navy);
