@@ -150,7 +150,9 @@ if (galleryFilters) {
       button.setAttribute("aria-pressed", String(button.dataset.filter === selected));
     }
     for (const entry of entries) {
-      entry.hidden = selected !== "all" && entry.dataset.event !== selected;
+      entry.hidden = selected === "all"
+        ? entry.classList.contains("gallery-media-detail")
+        : entry.dataset.event !== selected;
       if (entry.matches("figure")) {
         observer?.unobserve(entry);
         entry.classList.remove("is-entering");
